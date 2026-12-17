@@ -17,7 +17,7 @@
     "last_alert_price": 1569
   },
   "SMARTY.CZ|https://www.smarty.cz/Pokemon-TCG-SV8-5-Prismatic-Evolutions-Elite-Trainer-Box-4p207320": {
-    "available": false,
-    "last_alert_price": null
+    "available": true,
+    "last_alert_price": 1569
   }
 }
